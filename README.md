@@ -57,7 +57,7 @@ drive.weixin.qq.com                    ← 外层 SPA 页面
 ### 安装
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/ayoowee/wechat-doc-downloader.git
 cd wechat-doc-downloader
 npm install
 ```
