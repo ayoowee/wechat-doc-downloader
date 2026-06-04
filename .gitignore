@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.pdf
+*.png
+slides/
+/tmp/
+.DS_Store
+*.log

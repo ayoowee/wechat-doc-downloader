@@ -1,0 +1,35 @@
+{
+  "name": "wechat-doc-downloader",
+  "version": "1.0.0",
+  "description": "通过 Puppeteer 自动化下载微信文档/腾讯文档中的受限文件（无下载按钮、仅预览模式）。核心原理：复用 Chrome 用户配置保留登录态 → Weboffice iframe → 逐页 scrollIntoView 触发懒加载 → 截图 canvas 元素 → 合并为 PDF。",
+  "main": "src/download.js",
+  "type": "module",
+  "scripts": {
+    "download": "node src/download.js",
+    "diagnose": "node src/diagnose.js"
+  },
+  "keywords": [
+    "wechat",
+    "weixin",
+    "tencent-docs",
+    "weboffice",
+    "puppeteer",
+    "pdf-download",
+    "document-downloader",
+    "微信文档",
+    "腾讯文档",
+    "文档下载"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
