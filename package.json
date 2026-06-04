@@ -23,7 +23,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "puppeteer": "^24.0.0"
+    "puppeteer": "^24.43.1"
   },
   "engines": {
     "node": ">=18.0.0"
